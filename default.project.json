@@ -1,0 +1,17 @@
+{
+  "name": "Phàm Nhân Vấn Đạo",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Cultivation": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "CultivationServer": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "CultivationHUD": { "$path": "src/client/CultivationHUD.client.luau" }
+      }
+    }
+  }
+}
